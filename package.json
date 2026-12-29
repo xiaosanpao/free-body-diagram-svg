@@ -1,0 +1,38 @@
+{
+  "name": "free-body-diagram-svg",
+  "version": "1.0.0",
+  "description": "Zero-dependency Newtonian mechanics inclined-plane solver and SVG free-body diagram (FBD) generator with tilted axes and boundary-case checks.",
+  "type": "module",
+  "main": "./index.mjs",
+  "types": "./index.d.ts",
+  "bin": {
+    "free-body-diagram-svg": "./cli.mjs"
+  },
+  "files": [
+    "index.mjs",
+    "index.d.ts",
+    "cli.mjs",
+    "presets.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node test.mjs"
+  },
+  "keywords": [
+    "physics",
+    "free-body-diagram",
+    "svg",
+    "inclined-plane",
+    "mechanics",
+    "stem-education",
+    "edtech",
+    "visualization"
+  ],
+  "homepage": "https://ahaboard.net/tools/free-body-diagram-maker",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xiaosanpao/free-body-diagram-svg.git"
+  },
+  "license": "MIT"
+}

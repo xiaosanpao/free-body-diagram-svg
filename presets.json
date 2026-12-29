@@ -1,0 +1,10 @@
+{
+  "schemaVersion": "1.0.0",
+  "interactiveWhiteboardTool": "https://ahaboard.net/tools/free-body-diagram-maker",
+  "presets": [
+    { "id": "incline-30-friction", "label": "Block on 30° Incline (μk = 0.20)", "massKg": 10, "angleDeg": 30, "muK": 0.2, "g": 9.8 },
+    { "id": "incline-45-frictionless", "label": "Frictionless 45° Incline", "massKg": 5, "angleDeg": 45, "muK": 0, "g": 9.8 },
+    { "id": "flat-0-boundary", "label": "0° Flat Surface Boundary Check", "massKg": 10, "angleDeg": 0, "muK": 0.2, "g": 9.8 },
+    { "id": "vertical-90-boundary", "label": "90° Free-Fall Boundary Check", "massKg": 10, "angleDeg": 90, "muK": 0.2, "g": 9.8 }
+  ]
+}
